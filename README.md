@@ -1,24 +1,103 @@
-# UI-UX-Experiment6
-## NAME: SWARNA PRIYA S
-## REG.NO: 212225040447
-## Aim:
-To complete the Combined Scenarois.
-## Algorithm:
-Solution Ideation: Use a known UX problem (e.g., booking an appointment in a hospital app). Task: Conduct crazy 8s or brainwriting ideation exercise. Generate multiple low-fidelity ideas.
+# **HANDS-ON UI/UX EXPERIMENT – 6**
 
-Creating User Stories: Use personas and their goals to write user stories. Task: Write at least 5 user stories using this format: As a [user], I want to [goal], so that [benefit].
+**Name:** SWARNA PRIYA S\
+**Register Number:** 212225040447\
+**Date:** 10.12.2026
 
-Creating Scenarios: Select a user story. Task: Create a narrative scenario that describes the user in context. Include emotional states, tasks, and environment.
+## **1. Ideation – Crazy 8s Method**
 
-Flow Diagrams / Flow Mapping: Choose a task (e.g., ordering food via app). Task: Draw a task flow diagram or user flow. Use standard symbols (start, decision, action, etc.).
+**Problem:** Hospital Appointment Booking App.
 
-Information Architecture (IA): Take an example website or app (e.g., university site, news portal). Task: Perform  card sorting (open or closed). Create a site map showing categorized structure.
+**8 Low-Fidelity Ideas:**
 
-## Output:
-![image](https://github.com/user-attachments/assets/a876f165-659b-454a-a46d-6b7e30da7e99)
-![image](https://github.com/user-attachments/assets/01357790-cc04-4e47-af94-e3a83d400978)
-![image](https://github.com/user-attachments/assets/6c3341a4-a084-4d12-8ca2-39b4244b2c86)
-![image](https://github.com/user-attachments/assets/a900416a-64ec-4e1a-a775-a75db039d6c4)
+1. Simple login using OTP.
+2. Search doctors by specialization.
+3. View doctor details.
+4. Select appointment date.
+5. Choose available time slots.
+6. Online payment.
+7. Booking confirmation.
+8. Appointment reminders.
 
-## Result:
-The Combined Scenarois is completed and verified.
+**Result:** Eight ideas were generated using the Crazy 8s method.
+
+## **2. Creating User Stories**
+
+**Persona:** Priya – A working woman who wants to book hospital appointments easily.
+
+1. As a patient, I want to login easily, so that I can use the app.
+2. As a patient, I want to search doctors, so that I can find the right doctor.
+3. As a patient, I want to select a date, so that I can book an appointment.
+4. As a patient, I want to choose a time slot, so that I can avoid waiting.
+5. As a patient, I want to receive confirmation, so that I know my booking is successful.
+
+## **3. Creating Scenarios**
+
+**Selected User Story:** As a patient, I want to book an appointment online, so that I can save time.
+
+**Scenario:**
+
+Priya feels unwell and opens the hospital app. She searches for a doctor, selects a date and time, and completes the payment. She receives booking confirmation and feels happy.
+
+- **Emotions:** Worried → Comfortable → Happy.
+- **Tasks:** Login, search doctor, select date, payment and confirmation.
+- **Environment:** Mobile phone and internet.
+
+## **4. Flow Diagrams / Flow Mapping**
+
+**Task:** Ordering Food Using an App.
+
+START
+
+Open App
+
+Search Food
+
+Select Food
+
+Add to Cart
+
+Make Payment
+
+Order Confirmation
+
+END
+
+## **5. Information Architecture (IA)**
+
+**Example:** University Website.
+
+**Card Sorting:**
+
+| Category   | Information        |
+| ---------- | ------------------ |
+| About Us   | Overview, Faculty  |
+| Academics  | Courses, Results   |
+| Admissions | Fees, Scholarships |
+| Activities | Events, Placements |
+| Support    | Contact, Help      |
+
+**Site Map:**
+
+University Website
+
+About Us
+
+Academics
+
+Admissions
+
+Activities
+
+Support
+
+**Benefits:**
+
+1. Organizes information.
+2. Improves navigation.
+3. Saves user time.
+4. Reduces confusion.
+
+## **RESULT**
+
+Thus, ideation, user stories, scenarios, flow mapping and Information Architecture were successfully studied and applied to real-world examples.
